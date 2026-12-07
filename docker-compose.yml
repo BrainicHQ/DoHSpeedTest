@@ -1,0 +1,12 @@
+services:
+  dohspeedtest:
+    pull_policy: build
+    build: 
+      dockerfile: Dockerfile
+    container_name: dohspeedtest
+    restart: unless-stopped
+    ports:
+      - 80:80
+
+     
+    
