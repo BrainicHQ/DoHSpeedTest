@@ -60,7 +60,10 @@ const DEFAULT_DNS_SERVERS = Object.freeze([
     { name: "UncensoredDNS", countryCode: "DK", country: "Denmark", url: "https://anycast.uncensoreddns.org/dns-query", ips: ["91.239.100.100", "89.233.43.71"] },
     { name: "RethinkDNS", countryCode: "US", country: "United States", url: "https://sky.rethinkdns.com/dns-query", ips: ["104.21.83.62", "172.67.214.246"], allowCors: false },
     { name: "FlashStart (registration required)", countryCode: "IT", country: "Italy", url: "https://doh.flashstart.com/f17c9ee5", type: "post", allowCors: false, ips: ["185.236.104.104"] },
-    { name: "Comcast Xfinity", countryCode: "US", country: "United States", url: "https://doh.xfinity.com/dns-query", type: "get", allowCors: false, ips: ["75.75.75.75", "75.75.76.76"] }
+    { name: "Comcast Xfinity", countryCode: "US", country: "United States", url: "https://doh.xfinity.com/dns-query", type: "get", allowCors: false, ips: ["75.75.75.75", "75.75.76.76"] },
+    { name: "DNSBunker", countryCode: "DE", country: "Germany", url: "https://dnsbunker.org/dns-query", ips: ["185.250.250.61"] },
+    { name: "dnsforge.de", countryCode: "DE", country: "Germany", url: "https://dnsforge.de/dns-query", ips: ["49.12.67.122", "91.99.154.175", "176.9.1.117","176.9.93.198"] },
+    { name: "DNSGuard", countryCode: "DE", country: "Germany", url: "https://dns.dnsguard.pub/dns-query", ips: ["62.192.153.242", "62.192.153.243"] }
 ]);
 
 let topWebsites = loadStoredHostnames();
