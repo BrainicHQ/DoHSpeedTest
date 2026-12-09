@@ -39,12 +39,33 @@ processes. This approach offers several advantages:
 - **Reduced Latency**: Eliminates potential server-side processing delays, offering faster, more direct DNS speed
   assessments.
 
-## 📥 Installation
+## 📥 Installation / Docker
 
 Experience DNS Speed Test locally:
 
 1. Clone the repository: `git clone https://github.com/BrainicHQ/DoHSpeedTest.git`
 2. Open `index.html` in your browser to initiate the testing.
+
+***
+
+Build and start the website in a Docker container:
+
+1. Clone the repository: `git clone https://github.com/BrainicHQ/DoHSpeedTest.git`
+2. Open the directory.
+   
+Run with _docker_:
+
+```bash
+docker build -t dohspeedtest .
+docker run -it dohspeedtest
+```
+Run with _docker compose_:
+```bash
+docker compose up
+```
+
+Access the website at `http://localhost`
+
 
 ## 🤝 Contributing
 
