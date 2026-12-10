@@ -63,7 +63,11 @@ const DEFAULT_DNS_SERVERS = Object.freeze([
     { name: "Comcast Xfinity", countryCode: "US", country: "United States", url: "https://doh.xfinity.com/dns-query", type: "get", allowCors: false, ips: ["75.75.75.75", "75.75.76.76"] },
     { name: "DNSBunker", countryCode: "DE", country: "Germany", url: "https://dnsbunker.org/dns-query", ips: ["185.250.250.61"] },
     { name: "dnsforge.de", countryCode: "DE", country: "Germany", url: "https://dnsforge.de/dns-query", ips: ["49.12.67.122", "91.99.154.175", "176.9.1.117","176.9.93.198"] },
-    { name: "DNSGuard", countryCode: "DE", country: "Germany", url: "https://dns.dnsguard.pub/dns-query", ips: ["62.192.153.242", "62.192.153.243"] }
+    { name: "DNSGuard", countryCode: "DE", country: "Germany", url: "https://dns.dnsguard.pub/dns-query", ips: ["62.192.153.242", "62.192.153.243"] },
+    { name: "BlahDNS SG", countryCode: "SG", country: "Singapore", url: "https://doh-sg.blahdns.com/dns-query", ips: ["46.250.226.242"] },
+    { name: "BlahDNS DE", countryCode: "DE", country: "Germany", url: "https://doh-de.blahdns.com/dns-query", ips: ["78.46.244.143"] },
+    { name: "FFMUC DNS", countryCode: "DE", country: "Germany", url: "https://doh.ffmuc.net/dns-query", ips: ["5.1.66.255", "185.150.99.255"] },
+    { name: "DNS4all", countryCode: "NL", country: "Netherlands", url: "https://doh.dns4all.eu/dns-query", ips: ["194.0.5.3"] }
 ]);
 
 let topWebsites = loadStoredHostnames();
