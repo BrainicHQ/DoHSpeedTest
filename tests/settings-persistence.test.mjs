@@ -158,7 +158,7 @@ function listText(element) {
     }))`, context);
     const missingCountry = providers.filter(server => !server.countryCode || !server.country || !server.flag);
 
-    assert.equal(providers.length, 26);
+    assert.equal(providers.length, 27);
     assert.equal(missingCountry.length, 0);
 }
 
@@ -247,7 +247,7 @@ function listText(element) {
     assert.deepEqual(JSON.parse(storage.get(DOH_KEY)), [custom]);
 
     const onlyRetired = createHarness({ [DOH_KEY]: JSON.stringify(retired) });
-    assert.equal(vm.runInNewContext('dnsServers.length', onlyRetired.context), 26);
+    assert.equal(vm.runInNewContext('dnsServers.length', onlyRetired.context), 27);
     assert.equal(vm.runInNewContext('dnsServers.some(server => server.url.includes("mullvad.net"))', onlyRetired.context), false);
 
     const empty = createHarness({ [DOH_KEY]: '[]' });

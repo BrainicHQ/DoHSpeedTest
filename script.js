@@ -60,7 +60,8 @@ const DEFAULT_DNS_SERVERS = Object.freeze([
     { name: "UncensoredDNS", countryCode: "DK", country: "Denmark", url: "https://anycast.uncensoreddns.org/dns-query", ips: ["91.239.100.100", "89.233.43.71"] },
     { name: "RethinkDNS", countryCode: "US", country: "United States", url: "https://sky.rethinkdns.com/dns-query", ips: ["104.21.83.62", "172.67.214.246"], allowCors: false },
     { name: "FlashStart (registration required)", countryCode: "IT", country: "Italy", url: "https://doh.flashstart.com/f17c9ee5", type: "post", allowCors: false, ips: ["185.236.104.104"] },
-    { name: "Comcast Xfinity", countryCode: "US", country: "United States", url: "https://doh.xfinity.com/dns-query", type: "get", allowCors: false, ips: ["75.75.75.75", "75.75.76.76"] }
+    { name: "Comcast Xfinity", countryCode: "US", country: "United States", url: "https://doh.xfinity.com/dns-query", type: "get", allowCors: false, ips: ["75.75.75.75", "75.75.76.76"] },
+    { name: "CoolDNS", countryCode: "SG", country: "Singapore", url: "https://dns.cooldns.one/dns-query", type: "get", allowCors: true, ips: ["43.156.246.103", "13.223.33.183", "43.166.14.105", "3.6.74.129", "63.177.4.1"] }
 ]);
 
 let topWebsites = loadStoredHostnames();
